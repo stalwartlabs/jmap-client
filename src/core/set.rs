@@ -144,6 +144,8 @@ pub enum SetErrorType {
     AlreadyExists,
     #[serde(rename = "invalidScript")]
     InvalidScript,
+    #[serde(rename = "invalidSieve")]
+    InvalidSieve,
     #[serde(rename = "scriptIsActive")]
     ScriptIsActive,
     #[serde(rename = "sieveIsActive")]
@@ -435,6 +437,7 @@ impl Display for SetErrorType {
             SetErrorType::CannotUnsend => write!(f, "cannotUnsend"),
             SetErrorType::AlreadyExists => write!(f, "alreadyExists"),
             SetErrorType::InvalidScript => write!(f, "invalidScript"),
+            SetErrorType::InvalidSieve => write!(f, "invalidSieve"),
             SetErrorType::ScriptIsActive => write!(f, "scriptIsActive"),
             SetErrorType::SieveIsActive => write!(f, "sieveIsActive"),
         }
